@@ -66,6 +66,7 @@ This repository contains list of web security related resources that you can use
 - [HTB Certified Web Exploitation Expert (HTB CWEE)](https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-expert)
 - [TryHackMe Junior Penetration Tester(PT1)](https://tryhackme.com/certification/junior-penetration-tester)
 - [TryHackMe Web App Pentester Level 1 (WEB1)](https://tryhackme.com/certification/web-application-pentester-level-1)
+- [Certified Application Security Specialist (CASS)](https://appsec.training/certification)
 
 ## Cheat sheets
 
